@@ -12,9 +12,7 @@ export const BUSINESS_INFO = {
   phoneFormatted: "+49 911 89314510",
   email: "info@keller-kuechenwelt.de",
   address: {
-    street: "Musterstraße 123",
     city: "Nürnberg",
-    zip: "90402",
     country: "Deutschland",
   },
   hours: {

@@ -89,9 +89,9 @@ export function Showroom() {
                     <MapPin className="h-6 w-6 text-primary" />
                   </div>
                   <div>
-                    <p className="font-semibold">Adresse</p>
+                    <p className="font-semibold">Standort</p>
                     <p className="text-sm text-muted-foreground">
-                      {BUSINESS_INFO.address.street}, {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                      {BUSINESS_INFO.address.city}
                     </p>
                   </div>
                 </div>
@@ -140,7 +140,7 @@ export function Showroom() {
                     rel="noopener noreferrer"
                   >
                     <MapPin className="h-5 w-5 mr-2" />
-                    Route planen
+                    Stadtplan öffnen
                   </a>
                 </Button>
               </div>

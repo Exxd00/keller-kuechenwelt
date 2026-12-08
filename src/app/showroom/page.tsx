@@ -118,11 +118,9 @@ export default function ShowroomPage() {
                 <div className="flex items-start gap-4">
                   <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <p className="font-medium">Adresse</p>
+                    <p className="font-medium">Standort</p>
                     <p className="text-muted-foreground">
-                      {BUSINESS_INFO.address.street}
-                      <br />
-                      {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                      {BUSINESS_INFO.address.city}
                     </p>
                   </div>
                 </div>
@@ -168,7 +166,7 @@ export default function ShowroomPage() {
                       rel="noopener noreferrer"
                     >
                       <Navigation className="h-4 w-4 mr-2" />
-                      Route planen
+                      Stadtplan öffnen
                     </a>
                   </Button>
                 </div>

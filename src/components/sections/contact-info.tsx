@@ -72,11 +72,9 @@ export function ContactInfo() {
                     <MapPin className="h-6 w-6 text-primary" />
                   </div>
                   <div>
-                    <p className="font-medium mb-1">Adresse</p>
+                    <p className="font-medium mb-1">Standort</p>
                     <p className="text-sm text-muted-foreground">
-                      {BUSINESS_INFO.address.street}
-                      <br />
-                      {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                      {BUSINESS_INFO.address.city}
                     </p>
                   </div>
                 </div>
@@ -109,7 +107,7 @@ export function ContactInfo() {
                   rel="noopener noreferrer"
                 >
                   <Navigation className="h-4 w-4" />
-                  Route planen
+                  Stadtplan öffnen
                 </a>
               </Button>
             </ScrollReveal>
@@ -125,9 +123,7 @@ export function ContactInfo() {
                     Keller Küchenwelt
                   </h3>
                   <p className="text-sm text-muted-foreground mb-4">
-                    {BUSINESS_INFO.address.street}
-                    <br />
-                    {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                    {BUSINESS_INFO.address.city}
                   </p>
                   <Button asChild>
                     <a

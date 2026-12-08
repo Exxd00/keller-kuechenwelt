@@ -46,10 +46,7 @@ export function Footer() {
               </a>
               <div className="flex items-start gap-3 text-muted-foreground">
                 <MapPin className="h-4 w-4 flex-shrink-0 mt-0.5" />
-                <span>
-                  {BUSINESS_INFO.address.street}<br />
-                  {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
-                </span>
+                <span>{BUSINESS_INFO.address.city}</span>
               </div>
             </div>
           </div>
@@ -118,7 +115,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                 >
                   <MapPin className="h-4 w-4 mr-2" />
-                  Route planen
+                  Stadtplan öffnen
                 </a>
               </Button>
             </div>
