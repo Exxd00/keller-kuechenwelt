@@ -26,8 +26,7 @@ export default function DatenschutzPage() {
           <p>
             <strong>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</strong>
             <br />
-            Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen
-            Kontaktdaten können Sie dem Impressum dieser Website entnehmen.
+            Angaben zur verantwortlichen Stelle finden Sie in Abschnitt 3.
           </p>
 
           <p>
@@ -61,19 +60,8 @@ export default function DatenschutzPage() {
 
           <h3>Hinweis zur verantwortlichen Stelle</h3>
           <p>
-            Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
-          </p>
-          <p>
-            {BUSINESS_INFO.name}
-            <br />
-            {BUSINESS_INFO.address.street}
-            <br />
-            {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
-            <br />
-            <br />
-            Telefon: {BUSINESS_INFO.phone}
-            <br />
-            E-Mail: {BUSINESS_INFO.email}
+            Name, Anschrift und Kontaktdaten der für die Datenverarbeitung auf dieser Website
+            verantwortlichen Stelle sind noch nicht bestätigt.
           </p>
 
           <h3>Speicherdauer</h3>

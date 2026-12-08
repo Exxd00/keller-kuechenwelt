@@ -73,11 +73,9 @@ export default function KontaktPage() {
               <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary transition-colors">
                 <MapPin className="h-6 w-6 text-primary group-hover:text-primary-foreground" />
               </div>
-              <h3 className="font-semibold mb-2">Adresse</h3>
+              <h3 className="font-semibold mb-2">Standort</h3>
               <p className="text-sm text-muted-foreground">
-                {BUSINESS_INFO.address.street}
-                <br />
-                {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                {BUSINESS_INFO.address.city}
               </p>
             </a>
 
@@ -112,7 +110,7 @@ export default function KontaktPage() {
                 rel="noopener noreferrer"
               >
                 <Navigation className="h-5 w-5 mr-2" />
-                Route planen
+                Stadtplan öffnen
               </a>
             </Button>
           </div>
@@ -130,9 +128,7 @@ export default function KontaktPage() {
                   {BUSINESS_INFO.name}
                 </h3>
                 <p className="text-sm text-muted-foreground mb-4">
-                  {BUSINESS_INFO.address.street}
-                  <br />
-                  {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                  {BUSINESS_INFO.address.city}
                 </p>
                 <Button asChild>
                   <a

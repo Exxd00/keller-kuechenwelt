@@ -3,7 +3,7 @@ import { BUSINESS_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Impressum",
-  description: `Impressum von ${BUSINESS_INFO.name}. Rechtliche Informationen und Kontaktdaten.`,
+  description: `Impressum der Website ${BUSINESS_INFO.name}.`,
 };
 
 export default function ImpressumPage() {
@@ -13,70 +13,10 @@ export default function ImpressumPage() {
         <div className="max-w-3xl mx-auto prose prose-neutral dark:prose-invert">
           <h1>Impressum</h1>
 
-          <h2>Angaben gemäß § 5 TMG</h2>
+          <h2>Angaben zum Diensteanbieter nach § 5 DDG</h2>
           <p>
-            <strong>{BUSINESS_INFO.name}</strong>
-            <br />
-            {BUSINESS_INFO.address.street}
-            <br />
-            {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
-          </p>
-
-          <h2>Kontakt</h2>
-          <p>
-            Telefon: {BUSINESS_INFO.phone}
-            <br />
-            E-Mail: {BUSINESS_INFO.email}
-          </p>
-
-          <h2>Umsatzsteuer-ID</h2>
-          <p>
-            Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:
-            <br />
-            DE XXX XXX XXX
-          </p>
-
-          <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
-          <p>
-            Max Keller
-            <br />
-            {BUSINESS_INFO.address.street}
-            <br />
-            {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
-          </p>
-
-          <h2>Streitschlichtung</h2>
-          <p>
-            Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{" "}
-            <a
-              href="https://ec.europa.eu/consumers/odr/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://ec.europa.eu/consumers/odr/
-            </a>
-            <br />
-            Unsere E-Mail-Adresse finden Sie oben im Impressum.
-          </p>
-          <p>
-            Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
-            Verbraucherschlichtungsstelle teilzunehmen.
-          </p>
-
-          <h2>Haftung für Inhalte</h2>
-          <p>
-            Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten
-            nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als
-            Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
-            Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige
-            Tätigkeit hinweisen.
-          </p>
-          <p>
-            Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den
-            allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch
-            erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei
-            Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend
-            entfernen.
+            Dieses Impressum ist unvollständig. Name, Anschrift und Kontaktdaten des
+            Diensteanbieters dieser Website sind noch nicht bestätigt.
           </p>
 
           <h2>Haftung für Links</h2>

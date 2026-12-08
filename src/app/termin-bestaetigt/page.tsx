@@ -42,9 +42,7 @@ export default function TerminBestaetigtPage() {
                   <p className="text-sm text-muted-foreground">
                     {BUSINESS_INFO.name}
                     <br />
-                    {BUSINESS_INFO.address.street}
-                    <br />
-                    {BUSINESS_INFO.address.zip} {BUSINESS_INFO.address.city}
+                    {BUSINESS_INFO.address.city}
                   </p>
                 </div>
               </div>
@@ -115,7 +113,7 @@ export default function TerminBestaetigtPage() {
                 rel="noopener noreferrer"
               >
                 <MapPin className="h-4 w-4 mr-2" />
-                Route planen
+                Stadtplan öffnen
               </a>
             </Button>
           </div>

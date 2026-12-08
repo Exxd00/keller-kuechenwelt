@@ -58,15 +58,8 @@ export default function HomePage() {
             email: "info@keller-kuechenwelt.de",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Musterstraße 123",
               addressLocality: "Nürnberg",
-              postalCode: "90402",
               addressCountry: "DE",
-            },
-            geo: {
-              "@type": "GeoCoordinates",
-              latitude: "49.4521",
-              longitude: "11.0767",
             },
             openingHoursSpecification: [
               {
